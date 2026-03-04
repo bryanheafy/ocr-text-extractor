@@ -26,5 +26,5 @@ Desktop application built with Python (Tkinter) to extract text via OCR from sca
 Clone the repository:
 
 ```bash
-git clone https://github.com/bryanheafy/Portfolio.git
+git clone https://github.com/bryanheafy/ocr-text-extractor.git
 cd "Extraccion de Texto"
